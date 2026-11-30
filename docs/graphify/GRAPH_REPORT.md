@@ -1,48 +1,46 @@
-# Graph Report - adaptive-tutor-agent  (2026-11-23)
+# Graph Report - adaptive-tutor-agent  (2026-11-30)
 
 ## Corpus Check
-- 131 files · ~123,378 words
+- 132 files · ~123,766 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 5 file(s) not represented in the graph (top: .example 1, (none) 1, .css 1)
+- Unclassified: 4 file(s) not represented in the graph (top: .example 1, (none) 1, .jsonl 1)
 
 ## Summary
-- 745 nodes · 1761 edges · 35 communities (31 shown, 4 thin omitted)
+- 757 nodes · 1773 edges · 33 communities (28 shown, 5 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- grade/route.ts
-- getActiveStudent()
+- data.ts
 - launch.mjs
+- getActiveStudent()
 - text/route.ts
 - gamify.ts
 - admin/page.tsx
 - llm.ts
-- data.ts
-- subtopics-gen.ts
-- curriculum.ts
+- package.json
+- admin.ts
 - prompts.ts
-- requireAdmin()
-- react
 - compilerOptions
+- react
 - LearnPage()
-- devDependencies
 - scripts
-- dependencies
-- admin/sources/route.ts
-- learn/page.tsx
+- requireAdmin()
 - MarkdownLite.tsx
 - ContentModals.tsx
-- AddSubjectModal()
 - ModelPicker()
+- learn/page.tsx
+- AddSubjectModal()
+- dependencies
 - getAllTopics()
-- package.json
-- select/route.ts
+- schemas.ts
 - subtopic-nav.test.ts
 - chunks/route.ts
+- topics/[id]/route.ts
 - tailwindcss
 - run-e2e.ts
 - next.config.mjs
+- engines
 - postcss.config.mjs
 
 ## God Nodes (most connected - your core abstractions)
@@ -72,23 +70,23 @@
 ## Import Cycles
 - None detected.
 
-## Communities (35 total, 4 thin omitted)
+## Communities (33 total, 5 thin omitted)
 
-### Community 0 - "grade/route.ts"
-Cohesion: 0.07
-Nodes (69): Body, dynamic, POST(), Body, dynamic, FALLBACK, POST(), POST() (+61 more)
+### Community 0 - "data.ts"
+Cohesion: 0.06
+Nodes (88): Body, dynamic, POST(), Body, dynamic, FALLBACK, POST(), POST() (+80 more)
 
-### Community 1 - "getActiveStudent()"
+### Community 1 - "launch.mjs"
+Cohesion: 0.05
+Nodes (54): BLOOM_LEVELS, SeedSubject, SeedTopic, SUBJECTS, TOPICS, applySchema(), ensureColumn(), SCHEMA_SQL (+46 more)
+
+### Community 2 - "getActiveStudent()"
 Cohesion: 0.05
 Nodes (57): dynamic, maxDuration, POST(), DELETE(), dynamic, GET(), POST(), dynamic (+49 more)
 
-### Community 2 - "launch.mjs"
-Cohesion: 0.08
-Nodes (35): buildAppBundle(), buildIcnsFromPng(), desktop, __dirname, ROOT, targets, checkNodeVersion(), __dirname (+27 more)
-
 ### Community 3 - "text/route.ts"
-Cohesion: 0.11
-Nodes (35): dynamic, maxDuration, POST(), chunkText(), crawlSite(), MAX_CRAWL_DEPTH, MAX_CRAWL_PAGES, sameSite() (+27 more)
+Cohesion: 0.07
+Nodes (51): DELETE(), dynamic, GET(), maxDuration, POST(), dynamic, maxDuration, POST() (+43 more)
 
 ### Community 4 - "gamify.ts"
 Cohesion: 0.08
@@ -99,122 +97,110 @@ Cohesion: 0.07
 Nodes (21): AdminPage(), ChatBubble(), ChatHistory(), ChatMessage, ChatSession, Chunk, CurriculumSubject, CurriculumTab() (+13 more)
 
 ### Community 6 - "llm.ts"
-Cohesion: 0.15
-Nodes (25): dynamic, maxDuration, POST(), dynamic, GET(), embedModel(), numCtx(), numPredict() (+17 more)
-
-### Community 7 - "data.ts"
 Cohesion: 0.13
-Nodes (25): db, globalForDb, sqlite, gaps, KnowledgeChunk, knowledgeChunks, Message, messages (+17 more)
+Nodes (29): dynamic, maxDuration, POST(), dynamic, GET(), embedModel(), numCtx(), numPredict() (+21 more)
 
-### Community 8 - "subtopics-gen.ts"
+### Community 7 - "package.json"
+Cohesion: 0.11
+Nodes (24): description, devDependencies, autoprefixer@^10.4.20, postcss@^8.4.49, tsx@^4.19.2, @types/better-sqlite3@^7.6.12, @types/katex@^0.16.7, @types/node@^22.10.5 (+16 more)
+
+### Community 8 - "admin.ts"
+Cohesion: 0.13
+Nodes (19): db, gaps, knowledgeChunks, Message, messages, Session, sessions, Source (+11 more)
+
+### Community 9 - "prompts.ts"
 Cohesion: 0.14
-Nodes (25): Body, dynamic, POST(), TopicInput, dynamic, maxDuration, POST(), loadEnv() (+17 more)
+Nodes (18): bloomName(), Gap, mastery, Mastery, Student, Subject, Topic, buildGradeMessages() (+10 more)
 
-### Community 9 - "curriculum.ts"
-Cohesion: 0.14
-Nodes (17): BLOOM_LEVELS, SeedSubject, SeedTopic, SUBJECTS, TOPICS, applySchema(), ensureColumn(), SCHEMA_SQL (+9 more)
-
-### Community 10 - "prompts.ts"
-Cohesion: 0.15
-Nodes (17): bloomName(), Gap, mastery, Mastery, Student, Subject, Topic, buildGradeMessages() (+9 more)
-
-### Community 11 - "requireAdmin()"
-Cohesion: 0.16
-Nodes (16): dynamic, GET(), dynamic, GET(), DELETE(), dynamic, PATCH(), DELETE() (+8 more)
-
-### Community 12 - "react"
-Cohesion: 0.15
-Nodes (14): COLORS, Modal(), Profile, ProfilesPage(), Health, HealthBadge(), applyTheme(), LABELS (+6 more)
-
-### Community 14 - "compilerOptions"
+### Community 11 - "compilerOptions"
 Cohesion: 0.11
 Nodes (18): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModules, jsx, lib, module (+10 more)
 
-### Community 15 - "LearnPage()"
+### Community 12 - "react"
+Cohesion: 0.16
+Nodes (13): COLORS, Modal(), Profile, ProfilesPage(), Health, HealthBadge(), applyTheme(), LABELS (+5 more)
+
+### Community 13 - "LearnPage()"
 Cohesion: 0.18
 Nodes (13): ActionBtn(), LearnPage(), askQuiz(), gradeAnswer(), historyForApi(), loadMessages(), onSelectSubject(), onSend() (+5 more)
 
-### Community 16 - "devDependencies"
-Cohesion: 0.12
-Nodes (16): devDependencies, autoprefixer@^10.4.20, tsx@^4.19.2, @types/better-sqlite3@^7.6.12, @types/katex@^0.16.7, @types/node@^22.10.5, @types/react-dom@^19.0.2, typescript@^5.7.3 (+8 more)
-
-### Community 17 - "scripts"
+### Community 14 - "scripts"
 Cohesion: 0.12
 Nodes (16): scripts, admin:grant, app:install, bootstrap, build, db:migrate, dev, launch (+8 more)
 
-### Community 18 - "dependencies"
-Cohesion: 0.13
-Nodes (15): dependencies, better-sqlite3@^11.8.1, drizzle-orm@^0.38.3, katex@^0.16.11, next@^15.1.4, ollama@^0.5.12, react-dom@^19.0.0, unpdf@^1.6.2 (+7 more)
+### Community 15 - "requireAdmin()"
+Cohesion: 0.21
+Nodes (12): dynamic, GET(), dynamic, GET(), DELETE(), dynamic, PATCH(), adminCurriculum() (+4 more)
 
-### Community 19 - "admin/sources/route.ts"
-Cohesion: 0.22
-Nodes (12): DELETE(), dynamic, GET(), maxDuration, POST(), dynamic, GET(), deleteSource() (+4 more)
+### Community 16 - "MarkdownLite.tsx"
+Cohesion: 0.23
+Nodes (13): Bubble(), MarkdownLite(), mathHtml(), MathToken, normalizeMath(), renderCodeAndMath(), renderInline(), renderMathTokens() (+5 more)
 
-### Community 20 - "learn/page.tsx"
+### Community 17 - "ContentModals.tsx"
+Cohesion: 0.16
+Nodes (10): ACTIVE_STATUSES, AddMaterialModal(), Chapter, ChapterBuilder(), Draft, DraftTopic, Modal(), Source (+2 more)
+
+### Community 18 - "ModelPicker()"
+Cohesion: 0.16
+Nodes (7): Filter, fmt(), fmtCtx(), ModelPicker(), OpenRouterModel, ProfileLlm, Props
+
+### Community 19 - "learn/page.tsx"
 Cohesion: 0.15
 Nodes (12): BLOOM, ChatMsg, Focus, Gap, NextStep, PHASE_LABELS, StateData, Subject (+4 more)
 
-### Community 21 - "MarkdownLite.tsx"
-Cohesion: 0.27
-Nodes (11): Bubble(), MarkdownLite(), mathHtml(), MathToken, normalizeMath(), renderCodeAndMath(), renderInline(), renderMathTokens() (+3 more)
-
-### Community 22 - "ContentModals.tsx"
-Cohesion: 0.18
-Nodes (10): ACTIVE_STATUSES, AddMaterialModal(), Chapter, ChapterBuilder(), Draft, DraftTopic, Modal(), Source (+2 more)
-
-### Community 23 - "AddSubjectModal()"
+### Community 20 - "AddSubjectModal()"
 Cohesion: 0.17
 Nodes (3): AddSubjectModal(), onChapterFile(), prettifyFileName()
 
-### Community 24 - "ModelPicker()"
-Cohesion: 0.18
-Nodes (7): Filter, fmt(), fmtCtx(), ModelPicker(), OpenRouterModel, ProfileLlm, Props
+### Community 21 - "dependencies"
+Cohesion: 0.15
+Nodes (13): dependencies, better-sqlite3@^11.8.1, katex@^0.16.11, next@^15.1.4, ollama@^0.5.12, react@^19.0.0, react-dom@^19.0.0, unpdf@^1.6.2 (+5 more)
 
-### Community 25 - "getAllTopics()"
-Cohesion: 0.25
+### Community 22 - "getAllTopics()"
+Cohesion: 0.23
 Nodes (9): dynamic, GET(), dynamic, GET(), AdminProfileChats, adminProfileChats(), AdminProfileDetail, adminProfileDetail() (+1 more)
 
-### Community 26 - "package.json"
-Cohesion: 0.18
-Nodes (10): description, postcss@^8.4.49, @types/react@^19.0.4, engines, node, name, private, version (+2 more)
+### Community 23 - "schemas.ts"
+Cohesion: 0.25
+Nodes (9): CurriculumDraft, CurriculumDraftSchema, GradeSchema, QuizQuestion, QuizQuestionSchema, SubtopicsDraft, SubtopicsSchema, zod@^3.24.1 (+1 more)
 
-### Community 27 - "select/route.ts"
-Cohesion: 0.32
-Nodes (6): COOKIE_OPTS, dynamic, POST(), hashPin(), touchStudent(), verifyPin()
-
-### Community 28 - "subtopic-nav.test.ts"
+### Community 24 - "subtopic-nav.test.ts"
 Cohesion: 0.39
 Nodes (6): allQuizzed(), findNextSubtopic(), ProgressMap, SubtopicItem, SubtopicProgressEntry, items
 
-### Community 29 - "chunks/route.ts"
+### Community 25 - "chunks/route.ts"
 Cohesion: 0.43
 Nodes (6): DELETE(), dynamic, GET(), deleteChunk(), getChunk(), listChunks()
 
-### Community 30 - "tailwindcss"
+### Community 26 - "topics/[id]/route.ts"
+Cohesion: 0.47
+Nodes (5): DELETE(), dynamic, PATCH(), deleteTopic(), updateTopic()
+
+### Community 27 - "tailwindcss"
 Cohesion: 0.50
 Nodes (3): tailwindcss@^3.4.17, tailwindcss, config
 
-### Community 31 - "run-e2e.ts"
+### Community 28 - "run-e2e.ts"
 Cohesion: 0.83
 Nodes (3): check(), cookieFrom(), main()
 
 ## Knowledge Gaps
-- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `next` connect `getActiveStudent()` to `grade/route.ts`, `text/route.ts`, `gamify.ts`, `admin/page.tsx`, `llm.ts`, `subtopics-gen.ts`, `requireAdmin()`, `react`, `dependencies`, `admin/sources/route.ts`, `learn/page.tsx`, `getAllTopics()`, `package.json`, `select/route.ts`, `chunks/route.ts`?**
-  _High betweenness centrality (0.292) - this node is a cross-community bridge._
-- **Should `grade/route.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.06654622101776574 - nodes in this community are weakly interconnected._
-- **Why does `vitest` connect `prompts.ts` to `grade/route.ts`, `getActiveStudent()`, `launch.mjs`, `text/route.ts`, `gamify.ts`, `llm.ts`, `data.ts`, `subtopics-gen.ts`, `curriculum.ts`, `devDependencies`, `MarkdownLite.tsx`, `package.json`, `subtopic-nav.test.ts`?**
+- **Why does `next` connect `getActiveStudent()` to `data.ts`, `text/route.ts`, `gamify.ts`, `admin/page.tsx`, `llm.ts`, `package.json`, `react`, `requireAdmin()`, `learn/page.tsx`, `dependencies`, `getAllTopics()`, `chunks/route.ts`, `topics/[id]/route.ts`?**
+  _High betweenness centrality (0.294) - this node is a cross-community bridge._
+- **Should `data.ts` be split into smaller, more focused modules?**
+  _Cohesion score 0.05819079527420208 - nodes in this community are weakly interconnected._
+- **Why does `vitest` connect `prompts.ts` to `data.ts`, `launch.mjs`, `getActiveStudent()`, `text/route.ts`, `gamify.ts`, `llm.ts`, `package.json`, `admin.ts`, `MarkdownLite.tsx`, `schemas.ts`, `subtopic-nav.test.ts`?**
   _High betweenness centrality (0.064) - this node is a cross-community bridge._
-- **Should `getActiveStudent()` be split into smaller, more focused modules?**
-  _Cohesion score 0.053313587560162905 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `react` to `gamify.ts`, `admin/page.tsx`, `learn/page.tsx`, `MarkdownLite.tsx`, `ContentModals.tsx`, `ModelPicker()`, `package.json`?**
-  _High betweenness centrality (0.060) - this node is a cross-community bridge._
 - **Should `launch.mjs` be split into smaller, more focused modules?**
-  _Cohesion score 0.08408163265306122 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05263157894736842 - nodes in this community are weakly interconnected._
+- **Why does `react` connect `react` to `gamify.ts`, `admin/page.tsx`, `package.json`, `MarkdownLite.tsx`, `ContentModals.tsx`, `ModelPicker()`, `learn/page.tsx`, `dependencies`?**
+  _High betweenness centrality (0.062) - this node is a cross-community bridge._
+- **Should `getActiveStudent()` be split into smaller, more focused modules?**
+  _Cohesion score 0.05225225225225225 - nodes in this community are weakly interconnected._
 - **Should `text/route.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.11416490486257928 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06603346901854365 - nodes in this community are weakly interconnected._
