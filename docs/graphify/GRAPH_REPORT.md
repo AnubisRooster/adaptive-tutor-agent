@@ -1,4 +1,4 @@
-# Graph Report - adaptive-tutor-agent  (2026-12-15)
+# Graph Report - adaptive-tutor-agent  (2026-12-21)
 
 ## Corpus Check
 - 132 files · ~124,624 words
