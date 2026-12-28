@@ -1,7 +1,7 @@
-# Graph Report - adaptive-tutor-agent  (2026-12-21)
+# Graph Report - adaptive-tutor-agent  (2026-12-28)
 
 ## Corpus Check
-- 132 files · ~124,624 words
+- 132 files · ~124,918 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: .example 1, (none) 1, .jsonl 1)
 
